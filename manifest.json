@@ -1,0 +1,64 @@
+{
+  "project": "Local Cognitive Architecture",
+  "version": "1.0.0",
+  "description": "Enterprise-grade semantic intelligence platform - self-hosted",
+  "components": {
+    "infrastructure": {
+      "falkordb": "Graph database (Redis-compatible)",
+      "qdrant": "Vector database (semantic search)",
+      "docker_compose": "Container orchestration"
+    },
+    "core_modules": {
+      "config.py": "Centralized configuration (Pydantic)",
+      "ontology.py": "Semantic schema (11 entities, 12 relations)",
+      "graph_store.py": "FalkorDB wrapper with Cypher support",
+      "vector_store.py": "Qdrant wrapper with embeddings",
+      "llm_client.py": "OpenAI-compatible local LLM client",
+      "doc_processor.py": "Multi-format document parsing & chunking",
+      "ingestion.py": "End-to-end ingestion pipeline",
+      "query_engine.py": "Hybrid retrieval (vector + graph)",
+      "agent_orchestrator.py": "LangGraph cyclic workflows",
+      "web_research.py": "Autonomous web research tool"
+    },
+    "interfaces": {
+      "main.py": "Command-line interface",
+      "dashboard.py": "Streamlit web dashboard",
+      "demo.py": "Component demonstration",
+      "validate.py": "Installation validation",
+      "test_system.py": "Integration testing"
+    }
+  },
+  "capabilities": [
+    "Ontology-driven entity extraction",
+    "Graph + vector hybrid retrieval",
+    "Multi-hop reasoning",
+    "Cyclic agent self-correction",
+    "Loophole detection",
+    "Historical pattern tracing",
+    "Entity comparison",
+    "Web research automation",
+    "Structured report generation"
+  ],
+  "hardware_tiers": {
+    "minimal": {
+      "ram": "8GB",
+      "gpu": "CPU only",
+      "model": "llama3.2:3b"
+    },
+    "standard": {
+      "ram": "16GB",
+      "gpu": "RTX 3060",
+      "model": "llama3.1:8b"
+    },
+    "professional": {
+      "ram": "32GB",
+      "gpu": "RTX 4090",
+      "model": "llama3.1:70b-Q4"
+    },
+    "enterprise": {
+      "ram": "128GB",
+      "gpu": "2x H100",
+      "model": "DeepSeek-V4-Pro"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+# Core Infrastructure
+FalkorDB>=1.0.0
+qdrant-client>=1.18.0
+redis>=5.0.0
+
+# LLM & Agent Framework
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-openai>=0.1.0
+langgraph>=0.1.0
+openai>=1.30.0
+
+# Local Embeddings & Models
+sentence-transformers>=3.0.0
+transformers>=4.40.0
+torch>=2.3.0
+
+# Document Processing
+pypdf>=4.0.0
+python-docx>=1.1.0
+markdown>=3.6.0
+beautifulsoup4>=4.12.0
+
+# Data & Utils
+pydantic>=2.7.0
+python-dotenv>=1.0.0
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.5.0
+networkx>=3.3.0
+
+# Web Scraping (for research data collection)
+requests>=2.31.0
+
+# Visualization & Monitoring
+rich>=13.7.0
+streamlit>=1.35.0
+plotly>=5.22.0
